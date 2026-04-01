@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Preview</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Detected Tables</h1>
+
+    {% for table, columns in tables.items() %}
+        <div class="card">
+            <h2>{{ table }}</h2>
+            <ul>
+                {% for col in columns %}
+                    <li>{{ col }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endfor %}
+
+    <form action="/generate" method="POST">
+        <button type="submit">Generate API 🚀</button>
+    </form>
+</div>
+
+</body>
+</html>

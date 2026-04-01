@@ -1,0 +1,1 @@
+console.log("Auto API Generator Loaded 🚀");
